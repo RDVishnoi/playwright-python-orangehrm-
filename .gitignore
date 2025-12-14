@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env
+
+# Playwright
+.playwright/
+playwright-report/
+test-results/
+
+# OS / Editor
+.vscode/
+.idea/
+.DS_Store
